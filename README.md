@@ -80,4 +80,5 @@ No external libraries needed — Tkinter is built-in.
 ```bash
 python pw_gui.py
 
+Feel free to explore the code. This project helped me understand basic password security and Python GUI concepts.
 
